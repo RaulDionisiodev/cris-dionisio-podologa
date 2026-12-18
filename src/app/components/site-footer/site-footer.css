@@ -1,0 +1,89 @@
+.footer {
+  padding-top: 4rem;
+  background-color: var(--color-wine);
+  color: var(--color-blush);
+}
+
+.grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.brand-name {
+  font-size: 2.75rem;
+  color: var(--color-white);
+}
+
+.brand-role {
+  font-size: 0.8rem;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+.title {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.bottom {
+  margin-top: 3rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid rgb(251 234 238 / 0.2);
+  font-size: 0.875rem;
+}
+
+.float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background-color: var(--color-rose);
+  color: var(--color-white);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease;
+}
+
+.float:hover {
+  transform: scale(1.06);
+}
+
+.float .icon-whatsapp {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}

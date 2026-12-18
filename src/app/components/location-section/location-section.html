@@ -1,0 +1,62 @@
+<section id="endereco" class="location" aria-labelledby="endereco-title">
+  <div class="container grid">
+    <div class="media">
+      <img
+        ngSrc="/images/estudio.webp"
+        width="1200"
+        height="655"
+        sizes="(min-width: 960px) 34rem, 90vw"
+        alt="Interior do estúdio de podologia com cadeira reclinável branca, toalhas e orquídeas"
+      />
+    </div>
+
+    <div class="info">
+      <p class="eyebrow">Venha nos visitar</p>
+      <h2 id="endereco-title" class="script">Onde estamos</h2>
+      <app-flourish />
+
+      <address class="details">
+        <div class="row">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
+            <circle cx="12" cy="9.5" r="2.5" />
+          </svg>
+          <div>
+              <p class="strong">{{ site.address.street }}</p>
+              <p>{{ addressLine }}</p>
+            <p class="muted">{{ site.address.reference }}</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <span class="icon-whatsapp" aria-hidden="true"></span>
+          <div>
+            <p class="strong">
+              <a [href]="whatsapp" target="_blank" rel="noopener">{{ site.phoneDisplay }}</a>
+            </p>
+            <p class="muted">Atendimento com hora marcada</p>
+          </div>
+        </div>
+      </address>
+
+      <div class="actions">
+        <a class="btn btn-primary" [href]="maps" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn btn-outline" [href]="whatsapp" target="_blank" rel="noopener">
+          <span class="icon-whatsapp" aria-hidden="true"></span>
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <figure class="map">
+      <iframe
+        [src]="mapEmbed"
+        title="Mapa do Google com a localização do estúdio Cris Dionísio Podóloga na Rua Beira Linha, 16, São Bento, Duque de Caxias"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+      ></iframe>
+      <figcaption class="sr-only">Localização do estúdio: {{ site.address.street }}, {{ addressLine }}</figcaption>
+    </figure>
+  </div>
+</section>

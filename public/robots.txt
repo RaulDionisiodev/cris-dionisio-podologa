@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.crisdionisiopodologa.com.br/sitemap.xml

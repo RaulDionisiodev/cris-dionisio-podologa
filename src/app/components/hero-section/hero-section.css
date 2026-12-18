@@ -1,0 +1,139 @@
+.hero {
+  padding-block: 3rem 4rem;
+  overflow: hidden;
+}
+
+.grid {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  animation: rise 0.8s ease both;
+}
+
+h1 {
+  margin: 0;
+}
+
+.title {
+  display: block;
+  font-size: clamp(3rem, 9vw, 5rem);
+  color: var(--color-wine);
+}
+
+.lead {
+  max-width: 34rem;
+  font-size: 1.125rem;
+}
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.125rem;
+}
+
+.benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.benefits .icon {
+  color: var(--color-rose);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.visual {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 26rem);
+  animation: rise 0.8s 0.15s ease both;
+}
+
+.arch {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: 999px 999px var(--radius-lg) var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.visual::before {
+  content: '';
+  position: absolute;
+  inset: -0.85rem;
+  border: 1px solid var(--color-gold);
+  border-radius: 999px 999px 2.25rem 2.25rem;
+  pointer-events: none;
+}
+
+.arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%;
+}
+
+.badge {
+  position: absolute;
+  left: -1rem;
+  bottom: 1.5rem;
+  max-width: 11rem;
+  padding: 0.9rem 1.25rem;
+  border: 2px dashed var(--color-rose);
+  border-radius: 50%;
+  background-color: rgb(255 255 255 / 0.92);
+  font-size: 1.6rem;
+  text-align: center;
+  color: var(--color-wine);
+  transform: rotate(-6deg);
+  box-shadow: var(--shadow-soft);
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding-block: 4.5rem 6rem;
+  }
+
+  .grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 4rem;
+  }
+
+  .visual {
+    width: 100%;
+    max-width: 28rem;
+  }
+
+  .badge {
+    left: -3rem;
+    max-width: 13rem;
+    font-size: 1.9rem;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

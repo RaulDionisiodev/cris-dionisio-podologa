@@ -1,0 +1,35 @@
+<section id="servicos" class="services" aria-labelledby="servicos-title">
+  <div class="container">
+    <header class="heading">
+      <p class="eyebrow">O que oferecemos</p>
+      <h2 id="servicos-title" class="script">Nossos serviços</h2>
+      <app-flourish align="center" />
+    </header>
+
+    <ul class="list">
+      @for (service of services; track service.name) {
+        <li>
+          <article class="card">
+            <div class="media">
+              <img
+                [ngSrc]="service.image"
+                width="1200"
+                height="655"
+                sizes="(min-width: 960px) 22rem, 90vw"
+                [alt]="service.alt"
+              />
+            </div>
+            <div class="body">
+              <h3 class="pill">{{ service.name }}</h3>
+              <p>{{ service.description }}</p>
+              <a class="link" [href]="service.link" target="_blank" rel="noopener">
+                Agendar {{ service.name }}
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

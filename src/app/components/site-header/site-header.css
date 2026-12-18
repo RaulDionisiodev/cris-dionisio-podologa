@@ -1,0 +1,68 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgb(251 234 238 / 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgb(143 107 52 / 0.2);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4.5rem;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.brand-name {
+  font-size: 2rem;
+  color: var(--color-rose);
+}
+
+.brand-role {
+  font-size: 0.7rem;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  padding-left: 0.45em;
+}
+
+.nav {
+  display: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 600;
+  padding-block: 0.25rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.nav a:hover {
+  border-color: var(--color-rose);
+}
+
+.cta {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+  }
+}

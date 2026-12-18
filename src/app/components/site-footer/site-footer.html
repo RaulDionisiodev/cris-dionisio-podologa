@@ -1,0 +1,38 @@
+<footer class="footer">
+  <div class="container grid">
+    <div class="brand">
+      <p class="brand-name script">{{ site.name }}</p>
+      <p class="brand-role">{{ site.role }}</p>
+      <p class="tagline">Cuidado e bem-estar para seus pés.</p>
+    </div>
+
+    <nav aria-label="Links do rodapé">
+      <h2 class="title">Navegação</h2>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#endereco">Endereço</a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="title">Contato</h2>
+      <ul>
+        <li>
+          <a [href]="whatsapp" target="_blank" rel="noopener">WhatsApp: {{ site.phoneDisplay }}</a>
+        </li>
+            <li>{{ site.address.street }}</li>
+            <li>{{ addressLine }}</li>
+        <li>{{ site.address.reference }}</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container bottom">
+    <p>&copy; {{ year }} {{ site.name }} {{ site.role }}. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="float" [href]="whatsapp" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <span class="icon-whatsapp" aria-hidden="true"></span>
+</a>

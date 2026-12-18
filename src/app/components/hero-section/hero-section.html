@@ -1,0 +1,52 @@
+<section id="inicio" class="hero" aria-labelledby="hero-title">
+  <div class="container grid">
+    <div class="content">
+      <p class="eyebrow">Estúdio de podologia</p>
+
+      <h1 id="hero-title">
+        <span class="sr-only">Cris Dionísio Podóloga: </span>
+        <span class="script title">Cuidado e bem-estar para seus pés!</span>
+      </h1>
+
+      <app-flourish />
+
+      <p class="lead">
+        Atendimento de podologia, pé e mão e spa dos pés em um espaço acolhedor, com higiene,
+        carinho e atenção a cada detalhe.
+      </p>
+
+      <ul class="benefits" aria-label="Benefícios">
+        @for (benefit of benefits; track benefit) {
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12.5l5 5L20 6.5" />
+            </svg>
+            {{ benefit }}
+          </li>
+        }
+      </ul>
+
+      <div class="actions">
+        <a class="btn btn-primary" [href]="whatsapp" target="_blank" rel="noopener">
+          <span class="icon-whatsapp" aria-hidden="true"></span>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+
+    <div class="visual">
+      <div class="arch">
+        <img
+          ngSrc="/images/hero-pes.webp"
+          width="1200"
+          height="2150"
+          priority
+          sizes="(min-width: 960px) 30rem, 90vw"
+          alt="Pés com pedicure francesinha descansando sobre toalha branca, ao lado de orquídeas cor-de-rosa"
+        />
+      </div>
+      <p class="badge script" aria-hidden="true">Agende seu atendimento!</p>
+    </div>
+  </div>
+</section>
