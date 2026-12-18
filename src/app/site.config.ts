@@ -14,6 +14,7 @@ export const SITE = {
     postalCode: '25045-366',
     reference: 'Em frente à academia do Wallace',
   },
+  developer: 'Raul Dionisio'
 } as const;
 
 export const ADDRESS_LINE = `${SITE.address.neighborhood}, ${SITE.address.city} - ${SITE.address.state}, CEP ${SITE.address.postalCode}`;
