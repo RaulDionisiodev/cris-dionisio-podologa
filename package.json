@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:cris-dionisio": "node dist/cris-dionisio/server/server.mjs"
+    "serve:ssr:cris-dionisio": "npx http-server dist/cris-dionisio/browser"
   },
   "private": true,
   "packageManager": "npm@11.13.0",
